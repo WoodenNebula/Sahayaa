@@ -1,17 +1,17 @@
-import Header from "./components/Header";
-import Catogeries from "./components/Categories";
-import Offers from "./components/Offers";
-import SellerStories from "./components/SellerStories";
 import Hero from "./components/Hero";
+import Header from "./components/Header";
+import SellerStories from "./components/SellerStories";
+import TopProducts from "./components/TopProducts";
+import Footer from "./components/Footer";
 
 export default function App() {
   return (
     <div className="container">
-      <Hero />
       <Header />
-      <Catogeries />
-      <Offers />
+      <Hero />
       <SellerStories />
+      <TopProducts />
+      <Footer />
     </div>
   );
 }

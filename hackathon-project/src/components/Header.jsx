@@ -1,48 +1,33 @@
-import { useState } from "react";
 import shoppingCart from "../assets/shopping-cart.png";
+import logo from "../assets/sahaaya-logo.png";
 
 export default function Header() {
-  const [selected, setSelected] = useState("categories");
-
   return (
     <div className="header-container">
       <header>
-        {/* logo */}
-        <h1>Sahaaya</h1>
+        <a href="#hero-section">
+          <img src={logo} alt="Shahaaya logo" className="logo" />
+        </a>
         <nav className="navbar">
           <ul>
-            <li
-              onClick={() => {
-                setSelected("categories");
-              }}
-            >
-              {" "}
-              <a href="#categories-section">
-                Categories {selected === "categories" ? <hr /> : <></>}
-              </a>
+            <li>
+              <a href="#seller-stories-section">Seller Stories</a>
             </li>
-            <li
-              onClick={() => {
-                setSelected("offers");
-              }}
-            >
-              <a href="#offers-section">
-                Offers {selected === "offers" ? <hr /> : <></>}
-              </a>
+            <li>
+              <a href="#top-products-section">Top Products</a>
             </li>
-            <li
-              onClick={() => {
-                setSelected("seller-stories");
-              }}
-            >
-              <a href="#seller-stories-section">
-                Seller Stories {selected === "seller-stories" ? <hr /> : <></>}
-              </a>
+            <li>
+              <a href="/about.html">About us</a>
+            </li>
+            <li>
+              <a href="/contact.html">Contact us</a>
             </li>
           </ul>
         </nav>
         <div className="signin-div">
-          <button className="signin-btn">Sign In</button>
+          <a href="/authenticate.html" className="signin-btn">
+            Sign In
+          </a>
           <img src={shoppingCart} alt="" />
         </div>
       </header>
