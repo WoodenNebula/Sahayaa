@@ -1,5 +1,6 @@
 import shoppingCart from "../assets/shopping-cart.png";
 import logo from "../assets/sahaaya-logo.png";
+import Auth from "./Auth";
 
 export default function Header() {
   return (
@@ -24,13 +25,16 @@ export default function Header() {
             </li>
           </ul>
         </nav>
-        <div className="signin-div">
-          <a href="/authenticate.html" className="signin-btn">
-            Sign In
-          </a>
-          <img src={shoppingCart} alt="" />
+        <div className="signin-btn">
+          {/* <div className="signin-btn"> */}
+          {Auth()}
+          {/* <div/> */}
+          {/* Sign In */}
         </div>
+        <img src={shoppingCart} alt="" />
       </header>
     </div>
   );
 }
+
+function handleLogin() {}
