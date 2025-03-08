@@ -5,15 +5,13 @@ export default function Header(props) {
   return (
     <div className="header-container">
       <header id="header-el">
-        <a href="#hero-section">
+        <a onClick={() => props.handleClick("landing")}>
           <img src={logo} alt="Shahaaya logo" className="logo" />
         </a>
         <nav className="navbar">
           <ul>
             <li>
-              <a target="_blank" href="/about.html">
-                About us
-              </a>
+              <a onClick={() => props.handleClick("about")}>About us</a>
             </li>
             <li>
               <a href="#seller-stories-section">Stories</a>

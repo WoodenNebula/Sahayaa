@@ -199,7 +199,7 @@ header {
 }
 
 .title h1 {
-  font-weight: 900;
+  font-weight: 800;
 }
 
 .about-section {
@@ -268,8 +268,95 @@ footer {
   width: 85vw;
   border: 0.5px solid #f1dede;
   border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
 }
 
 .footer-logo {
   width: 14vh;
+}
+
+.logo-social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-social .socials {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style-type: none;
+  align-items: center;
+}
+
+.links ul li a {
+  text-decoration: none;
+  color: #f1dede;
+}
+
+.links ul li a:hover {
+  text-decoration: underline;
+}
+
+.social-logo {
+  width: 40px;
+  cursor: pointer;
+}
+
+.subscribe {
+  color: #f1dede;
+}
+
+.subscribe h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.subscribe p {
+  font-size: 12px;
+}
+
+.subscribe input {
+  width: 232px;
+  height: 32px;
+  border-radius: 10px;
+  background-color: #f1dede;
+}
+
+.subscribe button {
+  width: 58px;
+  height: 32px;
+  border-radius: 10px;
+  font-size: 12px;
+  background-color: #f1dede;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.subscribe button:hover {
+  transform: translate(0, -2px);
+  transition: all 0.01s ease-in-out;
+}
+
+.subscribe button:active {
+  transform: translate(0, 0px);
+}
+
+.subscribe-input {
+  margin-top: 7px;
+  display: flex;
+  gap: 5px;
+}
+
+.subscribe-input input {
+  padding: 7px;
 }

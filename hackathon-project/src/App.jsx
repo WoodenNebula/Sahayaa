@@ -4,6 +4,7 @@ import SellerStories from "./components/SellerStories";
 import TopProducts from "./components/TopProducts";
 import Footer from "./components/Footer";
 import Products from "./pages/Products";
+import About from "./components/About";
 import { useState } from "react";
 
 export default function App() {
@@ -29,6 +30,7 @@ export default function App() {
       )}
 
       {page === "products" && <Products />}
+      {page === "about" && <About handleClick={changePage} />}
     </>
   );
 }

@@ -1,7 +1,7 @@
 export default function SellerStories() {
   return (
     <section id="seller-stories-section" className="seller-stories">
-      <div class="story-description">
+      <div className="story-description">
         <h2 className="extra-top-margin">This Month's Featured Seller</h2>
         <p className="extra-bottom-margin">
           Introducing our favorite seller this month, who didn't let his

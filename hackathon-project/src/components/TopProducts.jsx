@@ -1,7 +1,7 @@
 export default function SellerStories() {
   return (
     <section id="seller-stories-section" className="seller-stories">
-      <div class="story-description extra-top-margin">
+      <div className="story-description extra-top-margin">
         <h2>This Month's Featured Product</h2>
         <p class="extra-bottom-margin">
           Each month, we select a product based on the quantity sold and the
