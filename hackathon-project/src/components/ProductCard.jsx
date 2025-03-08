@@ -6,9 +6,9 @@ export function ProductCard({ product }) {
       </div>
       <div className="product-details">
         <h3 className="product-name">{product.name}</h3>
-        <a className="seller-name">{product.sellerName}</a>
+        <a className="seller-name">{product.seller.name}</a>
         <div className="product-footer">
-          <p className="product-price">${product.price.toFixed(2)}</p>
+          <p className="product-price">NRP {product.price}</p>
           <a href={`/product/${product.id}`} className="buy-button">
             Buy Now
           </a>
