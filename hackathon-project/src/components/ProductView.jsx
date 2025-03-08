@@ -9,7 +9,8 @@ const products = [
     sellerName: "Ramesh Barahi",
     // sellerProfileLink: "/seller/artisan-goods",
     price: 129.99,
-    imagePath: "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
+    imagePath:
+      "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
   },
   {
     id: "2",
@@ -17,7 +18,8 @@ const products = [
     sellerName: "Tech Haven",
     // sellerProfileLink: "/seller/tech-haven",
     price: 249.99,
-    imagePath: "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
+    imagePath:
+      "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
   },
   {
     id: "3",
@@ -25,7 +27,8 @@ const products = [
     sellerName: "Pottery Studio",
     // sellerProfileLink: "/seller/pottery-studio",
     price: 49.99,
-    imagePath: "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
+    imagePath:
+      "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
   },
   {
     id: "4",
@@ -33,7 +36,8 @@ const products = [
     sellerName: "Eco Apparel",
     // sellerProfileLink: "/seller/eco-apparel",
     price: 34.99,
-    imagePath: "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
+    imagePath:
+      "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
   },
   {
     id: "5",
@@ -41,7 +45,8 @@ const products = [
     sellerName: "Tech Haven",
     // sellerProfileLink: "/seller/tech-haven",
     price: 179.99,
-    imagePath: "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
+    imagePath:
+      "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
   },
   {
     id: "6",
@@ -49,13 +54,14 @@ const products = [
     sellerName: "Eco Essentials",
     // sellerProfileLink: "/seller/eco-essentials",
     price: 24.99,
-    imagePath: "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
+    imagePath:
+      "https://english.onlinekhabar.com/wp-content/uploads/2020/01/185A2582.jpg",
   },
 ];
 
 export default function ProductView() {
   return (
-    <div className="container">
+    <div className="product-container">
       <h1 className="page-title">Featured Products</h1>
       <ProductGrid products={products} />
     </div>

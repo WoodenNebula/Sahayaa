@@ -29,7 +29,7 @@ export default function App() {
         </div>
       )}
 
-      {page === "products" && <Products />}
+      {page === "products" && <Products handleClick={changePage} />}
       {page === "about" && <About handleClick={changePage} />}
     </>
   );
