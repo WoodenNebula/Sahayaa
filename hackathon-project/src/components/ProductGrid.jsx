@@ -1,11 +1,13 @@
-import { ProductCard } from "./ProductCard";
+import ProductCard from "./ProductCard";
 
-export function ProductGrid({ products }) {
+export default function ProductGrid({ products }) {
   return (
     <div className="product-grid">
-      {products.map((product) => (
-        <ProductCard key={product.id} product={product} />
-      ))}
+      {products
+        .sort((a, b) => a.id - b.id)
+        .map((product) => (
+          <ProductCard key={product.id} product={product} />
+        ))}
     </div>
   );
 }

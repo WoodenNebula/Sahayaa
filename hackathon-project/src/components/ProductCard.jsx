@@ -1,4 +1,8 @@
-export function ProductCard({ product }) {
+import { useState } from "react";
+import ProductPopup from "./ProductPopup";
+
+export default function ProductCard({ product }) {
+  const [isOpen, setIsOpen] = useState(false);
   return (
     <div className="product-card">
       <div className="product-image-container">
@@ -9,9 +13,11 @@ export function ProductCard({ product }) {
         <a className="seller-name">{product.seller.name}</a>
         <div className="product-footer">
           <p className="product-price">NRP {product.price}</p>
-          <a href={`/product/${product.id}`} className="buy-button">
-            Buy Now
+          <a onClick={() => setIsOpen(true)} className="view-button">
+            View Details
           </a>
+
+          {isOpen && <ProductPopup {...product} onClose={() => setIsOpen(false)} />}
         </div>
       </div>
     </div>

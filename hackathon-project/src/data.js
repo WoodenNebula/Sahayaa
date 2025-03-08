@@ -1,3 +1,6 @@
+import rameshB from "./assets/01.png";
+import garima from "./assets/03.png";
+import ramesh from "./assets/02.png";
 export default [
   {
     id: 1,
@@ -5,6 +8,7 @@ export default [
     seller: {
       id: 101,
       name: "Ramesh Barahi",
+      image: rameshB,
       story: `Ramesh Barahi’s life is a testament to quiet strength in the face of
             relentless hardship. Born with a fragile body that the world often
             overlooks, he refuses to let his disability define him. Though he
@@ -24,7 +28,8 @@ export default [
     name: "Himalayan Organic Honey",
     seller: {
       id: 102,
-      name: "Mountain Bee Farm",
+      image: ramesh,
+      name: "Ramesh Raut",
       story: "Supporting rural beekeepers by bringing pure Himalayan honey to the market.",
       contact: "+977-9812345678",
     },
@@ -34,7 +39,7 @@ export default [
     review: "Delicious and natural taste. Great for boosting immunity!",
   },
   {
-    id: 3,
+    id: 90,
     name: "Lokta Paper Journal",
     seller: {
       id: 103,
@@ -48,7 +53,7 @@ export default [
     review: "Beautifully textured paper. Perfect for journaling!",
   },
   {
-    id: 4,
+    id: 40,
     name: "Hemp Backpack",
     seller: {
       id: 104,
@@ -90,7 +95,7 @@ export default [
     review: "Great for meditation and relaxation. High-quality sound!",
   },
   {
-    id: 7,
+    id: 4,
     name: "Handwoven Dhaka Shawl",
     seller: {
       id: 101,
@@ -104,7 +109,7 @@ export default [
     review: "Elegant and high-quality craftsmanship. Love the intricate patterns!",
   },
   {
-    id: 8,
+    id: 9,
     name: "Pashmina Scarf",
     seller: {
       id: 108,
@@ -118,11 +123,12 @@ export default [
     review: "Super soft and luxurious! Worth every penny.",
   },
   {
-    id: 9,
+    id: 3,
     name: "Incense",
     seller: {
       id: 110,
       name: "Garima Sapkota",
+      image: garima,
       story: "Supporting her family by making and sellign incense ever since she was small.",
       contact: "+977-9876543210",
     },
