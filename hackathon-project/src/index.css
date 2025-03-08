@@ -228,7 +228,7 @@ header {
   font-weight: 500;
   font-size: 16px;
   box-shadow: 0 6px 4px 0 rgba(0, 0, 0, 0.25);
-  transition: all 0.3s ease-in-out;
+  transition: all 0.2s ease-in-out;
 }
 
 .buy-now-btn {
@@ -247,7 +247,7 @@ header {
 
 .explore-btn:hover,
 .buy-now-btn:hover {
-  scale: 1.1;
+  scale: 1.05;
 }
 
 .logo {
@@ -359,4 +359,13 @@ footer {
 
 .subscribe-input input {
   padding: 7px;
+}
+
+.about-us {
+  background-color: #f1dede;
+}
+
+.readme-info {
+  margin: 0 120px;
+  color: #434536;
 }

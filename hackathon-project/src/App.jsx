@@ -3,8 +3,9 @@ import Header from "./components/Header";
 import SellerStories from "./components/SellerStories";
 import TopProducts from "./components/TopProducts";
 import Footer from "./components/Footer";
-import Products from "./pages/Products";
+import Products from "./pages/Products/Products";
 import About from "./components/About";
+import Contact from "./components/Contact";
 import { useState } from "react";
 
 export default function App() {
@@ -31,6 +32,7 @@ export default function App() {
 
       {page === "products" && <Products handleClick={changePage} />}
       {page === "about" && <About handleClick={changePage} />}
+      {page === "contact" && <Contact handleClick={changePage} />}
     </>
   );
 }

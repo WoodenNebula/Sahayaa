@@ -1,5 +1,5 @@
-import Header from "../components/Header";
-import ProductView from "../components/ProductView";
+import Header from "../../components/Header";
+import ProductView from "../../components/ProductView";
 
 export default function Products(props) {
   return (

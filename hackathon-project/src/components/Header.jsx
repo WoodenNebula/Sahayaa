@@ -21,9 +21,7 @@ export default function Header(props) {
               <a onClick={() => props.handleClick("products")}>Products</a>
             </li>
             <li>
-              <a target="_blank" href="/contact.html">
-                Contact us
-              </a>
+              <a onClick={() => props.handleClick("contact")}>Contact us</a>
             </li>
           </ul>
         </nav>
