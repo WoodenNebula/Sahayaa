@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { onAuthStateChanged, signInWithPopup, signOut } from "firebase/auth";
 import { auth, googleAuthProvider } from "../firebase/firebase-config";
+import userIcon from "../assets/user.svg";
+import "../index.css";
 
 export default function Auth(props) {
   const [user, setUser] = useState(null);
@@ -50,7 +52,9 @@ export default function Auth(props) {
             msg: "User does not exist.",
           };
         });
-      } else if (error == "FirebaseError: Firebase: Error (auth/wrong-password).") {
+      } else if (
+        error == "FirebaseError: Firebase: Error (auth/wrong-password)."
+      ) {
         setSubmitNotification((prevValue) => {
           return {
             show: true,
@@ -72,12 +76,12 @@ export default function Auth(props) {
   };
 
   return user ? (
-    <a onClick={handleSignOut} className="signin-btn">
-      SignOut
+    <a onClick={handleSignOut} className="user-icon-container">
+      <img src={auth.currentUser.photoURL} alt="User Icon" />
     </a>
   ) : (
-    <a onClick={handleGoogleSignIn} className="signin-btn">
-      LogIn
+    <a onClick={handleGoogleSignIn} className="user-icon-container">
+      <img src={userIcon} alt="User Icon" />
     </a>
   );
 }
