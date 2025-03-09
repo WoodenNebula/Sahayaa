@@ -18,9 +18,9 @@ export default function SellerStories() {
             relentless hardship. Born with a fragile body that the world often
             overlooks, he refuses to let his disability define him. Though he
             cannot walk freely, his spirit roams through the strokes of his
-            paintbrush, turning his pain into beauty. Art is his escape...
+            paintbrush, turning his pain into beauty. Art is his escape...   <a href="#">Learn More</a>
           </p>
-          <a href="/about.html">Learn More</a>
+          <button className="support-seller-btn">Support The Seller</button>
         </div>
         <div className="right-container">
           <img

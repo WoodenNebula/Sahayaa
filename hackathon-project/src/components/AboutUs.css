@@ -1,0 +1,75 @@
+/* html * {
+  color: #424645;
+}
+
+.about-container {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  max-width: 900px;
+  padding: 20px;
+  margin: auto;
+  color: #333;
+}
+
+.about-hero-section {
+  text-align: center;
+  padding: 30px;
+  background-color: #f4f4f4;
+  border-radius: 10px;
+}
+
+.about-hero-section h1 {
+  font-size: 2.5em;
+  color: #444;
+}
+
+.about-section,
+.problem-section,
+.features-section,
+.future-section,
+.revenue-section,
+.cta-section {
+  margin: 30px 0;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-section > h2 {
+  color: #ff5f35;
+}
+
+h2 {
+  color: #555;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 10px 0;
+}
+
+strong {
+  color: #222;
+}
+
+.cta-section {
+  text-align: center;
+  background-color: #eee;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.cta-section h2 {
+  color: #222;
+}
+
+.cta-section p {
+  font-size: 1.1em;
+} */

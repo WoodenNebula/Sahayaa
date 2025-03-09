@@ -65,18 +65,27 @@ header {
   font-weight: 600;
 }
 
-.signin-btn {
+.signin-btn,
+.search-btn {
   cursor: pointer;
   padding: 10px 20px;
   transition: all 0.2s ease-in-out;
 }
 
-.signin-btn:hover {
+.signin-btn:hover,
+.search-btn:hover {
   scale: 1.1;
 }
 
-.signin-btn:active {
+.signin-btn:active,
+.search-btn:active {
   scale: 0.95;
+}
+
+.user-search-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .signin-div {
@@ -156,7 +165,7 @@ header {
 }
 
 .seller-img {
-  width: 600px;
+  width: 620px;
   border-radius: 16px;
 }
 
@@ -189,6 +198,7 @@ header {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  padding-bottom: 40px;
 }
 
 .title {
@@ -204,7 +214,7 @@ header {
 
 .about-section {
   margin-top: 20px;
-  width: 600px;
+  width: 700px;
   color: #f1dede;
   display: flex;
   flex-direction: column;
@@ -212,9 +222,13 @@ header {
 }
 
 .about-section p {
+  backdrop-filter: blur(9px);
   text-align: center;
   font-weight: 500;
-  margin-bottom: 60px;
+  line-height: 22px;
+  font-size: 18px;
+  letter-spacing: 0.6px;
+  margin-bottom: 40px;
 }
 
 .explore-btn {
@@ -368,4 +382,162 @@ footer {
 .readme-info {
   margin: 0 120px;
   color: #434536;
+}
+
+.fixed-textarea {
+  resize: none;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin: 0 120px;
+}
+
+form > input {
+  height: 36px;
+  width: 350px;
+  border-radius: 10px;
+  padding: 7px;
+}
+
+form > textarea {
+  width: 350px;
+  border-radius: 10px;
+  padding: 7px;
+}
+
+.contact-us {
+  font-size: 64px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 88vh;
+  justify-content: center;
+  margin-bottom: 50px;
+  gap: 20px;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 10px;
+  height: 30vw;
+  width: 30vw;
+  box-shadow: 2px 2px 40px 0px rgba(0, 0, 0, 0.25);
+}
+
+.form-label {
+  /* border: 2px solid red; */
+  width: 100%;
+  padding: 0 55px;
+  color: #434536;
+  margin-bottom: -10px;
+}
+
+.search-bar-container {
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+}
+
+.search-bar-container > input {
+  width: 600px;
+  border-radius: 10px;
+  height: 40px;
+  padding: 10px;
+}
+
+.search-bar-container > button {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+  width: 130px;
+  margin-left: 10px;
+  height: 40px;
+  background-color: #ff5f35;
+  border: 0.5px solid #f1dede;
+  border-radius: 10px;
+  color: #f1dede;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.search-bar-container > button:hover {
+  scale: 1.05;
+}
+
+.support-seller-btn {
+  width: 200px;
+  height: 39px;
+  margin-top: -10px;
+  background-color: #ff5f35;
+  border: 0.5px solid #f1dede;
+  border-radius: 8px;
+  color: #f1dede;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.support-seller-btn:hover {
+  scale: 1.05;
+}
+
+.left-container > p > a {
+  color: #9c9c98;
+  text-decoration-color: #9c9c98;
+}
+
+.left-container > p > a:hover {
+  color: #ff5f35;
+  text-decoration-color: #ff5f35;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  margin: 30px 120px;
+  /* border: 2px solid red; */
+  gap: 30px;
+  align-items: center;
+}
+
+.about-container * {
+  text-align: center;
+}
+
+.about-container p {
+  /* border: 2px solid blue; */
+  width: 55vw;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #c9bbbb;
+}
+
+.signin-btn {
+  display: flex; /* Enables flexbox */
+  align-items: center; /* Centers vertically */
+  justify-content: center; /* Centers horizontally */
+  overflow: hidden; /* Ensures image doesn’t overflow */
+  padding: 10px; /* Adjust padding as needed */
+  width: 75px; /* Set a fixed width */
+}
+
+.signin-btn img {
+  width: 100%; /* Make the image fit the button */
+  height: 100%; /* Make the image fill the button */
+  object-fit: contain; /* Ensures the image fits without distortion */
+  border-radius: 50%;
 }

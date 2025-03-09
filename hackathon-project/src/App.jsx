@@ -21,7 +21,7 @@ export default function App() {
       {page === "landing" && (
         <div className="container">
           <div className="landing-section">
-            <Header handleClick={changePage} />
+            <Header currentPage={page} handleClick={changePage} />
             <Hero handleClick={changePage} />
           </div>
           <SellerStories />

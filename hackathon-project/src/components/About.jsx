@@ -1,55 +1,88 @@
 import Header from "./Header";
 import ReactMarkdown from "react-markdown";
+import Footer from "./Footer";
+import "./AboutUs.css";
 
 export default function About(props) {
-  const readMe = `# Segfaulters
-
-**Sahaaya: Where Hope Meets Help**
-
-### About Sahaaya
-Sahaaya is a web-based e-commerce platform designed to exclusively feature handicrafts and local goods produced by marginalized artisans in Nepal, particularly those from disabled and disadvantaged communities. Our mission is to ensure economic inclusion, and cultural preservation while empowering artisans to reach a global market through ethical business practices.
-
-
-### Why This Platform?
-
-- **Limited Access to Market** – Many artisans lack exposure to larger markets and rely on local sales with minimal reach.
-- **Exploitation by Middlemen** – Artisans often receive only a small fraction of the final product price due to intermediaries taking unfair profits.
-- **Financial Exclusion** – Limited access to banking and digital payment solutions prevents artisans from scaling their businesses.
-- **Social Stigma and Discrimination** – Disabled and marginalized artisans face biases that limit their opportunities for fair trade and business growth.
-
-
-### Key Features
-
-1. **Fair Market Access** – Artisans can directly upload and sell their products on our platform without intermediaries taking unfair cuts.
-2. **Artisan Storytelling** – The platform highlights the struggles and journeys of the artisans, bringing awareness to their resilience and craftsmanship.
-3. **Buyer's Portal** – Customers can browse and purchase authentic, handcrafted goods while supporting ethical trade.
-4. **Secure and Inclusive Transactions** – Simple digital payment options tailored for artisans with limited financial literacy.
-5. **Community and Support** – A dedicated section for buyers and supporters to connect with artisans, fostering an inclusive and supportive marketplace.
-
-
-
-### Future Plans
-
-- **Seller Portals** – A dedicated space for each artisan, featuring their personal story, their full product catalog, and their best-selling items.
-- **Seller of the Month** – A recognition program highlighting outstanding artisans based on sales, craftsmanship, or impact, motivating them to grow their business.
-- **Expanded Digital Tools** – Providing artisans with easy-to-use tools for tracking sales, managing inventory, and understanding customer preferences.
-- **Training & Workshops** – Educational resources to help artisans improve their craft, financial literacy, and digital selling skills.
-- **Partnerships & Global Expansion** – Collaborating with NGOs, fair trade organizations, and international marketplaces to further boost exposure and sales.
-
-
-### Revenue Generation
-
-- **Platform Fees** – A modest on each product sold, ensuring artisans retain the majority of their earnings while maintaining platform operations.
-- **Advertising Revenue** – Ethical and relevant advertisements on the platform to create additional revenue without compromising user experience.
-
-Sahaaya aims to transform the way the world connects with Nepal’s marginalized artisans—ensuring they receive the recognition, respect, and income they deserve.
-`;
   return (
-    <div className="about-us">
+    <>
       <Header handleClick={props.handleClick} />
-      <div className="readme-info">
-        <ReactMarkdown>{readMe}</ReactMarkdown>
+      <div className="about-container">
+        <section className="hero-section">
+          <h1>Sahaaya: Where Hope Meets Help</h1>
+          <p>
+            Sahaaya is more than just an e-commerce platform—it’s a movement. We
+            empower Nepal’s marginalized artisans by providing them with direct
+            access to a global market, eliminating unfair middlemen, and
+            ensuring they receive the recognition and income they truly deserve.
+          </p>
+        </section>
+
+        <section className="about-us-section">
+          <h2>Why Sahaaya?</h2>
+          <p>
+            Many skilled artisans in Nepal struggle to sell their work beyond
+            local markets, limiting their income and growth. Middlemen often
+            take the majority of profits, leaving artisans with barely enough to
+            sustain themselves. Financial exclusion further worsens the
+            situation, as many lack access to banking or digital payment
+            systems. For disabled and marginalized artisans, social stigma
+            creates additional barriers, preventing them from reaching a fair
+            and supportive marketplace.
+          </p>
+        </section>
+
+        <section className="features-section">
+          <h2>What We Offer</h2>
+          <p>
+            Sahaaya connects artisans directly with customers, ensuring they
+            receive fair earnings for their craftsmanship. Each product tells a
+            story, allowing buyers to connect with the artisan behind it. We
+            provide secure and simple digital transactions, making financial
+            access easy even for those with limited banking options. More than
+            just a marketplace, Sahaaya builds a community where artisans,
+            buyers, and supporters uplift one another.
+          </p>
+        </section>
+
+        <section className="future-section">
+          <h2>Looking Ahead</h2>
+          <p>
+            Our vision extends beyond just selling products. We aim to create
+            personalized seller portals that showcase each artisan’s journey and
+            craftsmanship. A "Seller of the Month" program will highlight
+            outstanding artisans, motivating them to expand their work. We will
+            introduce digital tools to help artisans track sales, manage
+            inventory, and understand customer preferences. Additionally, we
+            plan to host workshops and training programs to enhance skills,
+            improve financial literacy, and support artisans in mastering
+            digital selling techniques.
+          </p>
+        </section>
+
+        <section className="revenue-section">
+          <h2>Sustaining Our Mission</h2>
+          <p>
+            To keep our platform thriving while ensuring artisans retain the
+            majority of their earnings, we apply a modest fee on each sale.
+            Additionally, we generate revenue through ethical advertising,
+            ensuring that the platform remains accessible and beneficial for all
+            without compromising user experience.
+          </p>
+        </section>
+
+        <section className="cta-section">
+          <h2>Be Part of the Change</h2>
+          <p>
+            Every purchase made on Sahaaya is a step towards economic
+            empowerment for Nepal’s artisans. Join us in supporting ethical
+            trade, preserving cultural heritage, and creating sustainable
+            opportunities. Together, we can transform lives, one handcrafted
+            product at a time.
+          </p>
+        </section>
       </div>
-    </div>
+      <Footer />
+    </>
   );
 }

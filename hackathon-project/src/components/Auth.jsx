@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { onAuthStateChanged, signInWithPopup, signOut } from "firebase/auth";
 import { auth, googleAuthProvider } from "../firebase/firebase-config";
 import userIcon from "../assets/user.svg";
+import "../index.css";
 
 export default function Auth(props) {
   const [user, setUser] = useState(null);
@@ -75,11 +76,11 @@ export default function Auth(props) {
   };
 
   return user ? (
-    <a onClick={handleSignOut} className="">
-      <img src={userIcon} alt="User Icon" />
+    <a onClick={handleSignOut} className="user-icon-container">
+      <img src={auth.currentUser.photoURL} alt="User Icon" />
     </a>
   ) : (
-    <a onClick={handleGoogleSignIn} className="">
+    <a onClick={handleGoogleSignIn} className="user-icon-container">
       <img src={userIcon} alt="User Icon" />
     </a>
   );

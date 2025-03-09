@@ -1,9 +1,13 @@
+html {
+  color: #434536;
+}
+
 .product-popup-overlay {
   position: fixed;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.5);
   display: flex;
-  align-items: center;
+  /* align-items: center; */
   justify-content: center;
   padding: 1rem;
   z-index: 50;
@@ -12,29 +16,41 @@
 .product-popup-container {
   background-color: white;
   border-radius: 0.5rem;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
   width: 100%;
   max-width: 64rem;
   max-height: 90vh;
   overflow: auto;
   position: relative;
+  background-color: #f1dede;
 }
 
 .close-button {
+  font-family: "Montserrat";
   position: absolute;
-  top: 1rem;
-  left: 1rem;
+  top: 3%;
+  right: 3%;
   padding: 0.5rem;
-  border-radius: 9999px;
-  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  background-color: transparent;
+  border: none;
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   z-index: 10;
-  border: none;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
-  transition: background-color 0.2s;
+  transition: all 0.2s;
+  font-weight: 500;
+  font-size: 20px;
+  color: #434536;
 }
 
 .close-button:hover {
+  scale: 1.08;
   background-color: white;
 }
 
@@ -59,6 +75,7 @@
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  overflow: hidden;
 }
 
 .product-image-container {
@@ -89,7 +106,16 @@
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--color-primary, #0070f3);
-  margin: 0;
+  margin-top: 0;
+}
+
+.popup-product-price {
+  font-size: 1.25rem;
+  /* border: 2px solid blue; */
+  font-weight: 600;
+  color: #434536;
+  margin-top: -10px;
+  margin-bottom: 10px;
 }
 
 .buy-button {
@@ -110,16 +136,21 @@
 }
 
 .seller-image-container {
-  position: relative;
-  height: 4rem;
-  width: 4rem;
-  border-radius: 9999px;
-  overflow: hidden;
-  background-color: var(--color-muted, #f3f4f6);
+  display: flex; /* Ensures proper alignment */
+  justify-content: center;
+  align-items: center;
+  width: 100px; /* Adjust size as needed */
+  height: 100px; /* Adjust size as needed */
+  border-radius: 50%;
+  overflow: hidden; /* Ensures the image stays within the circle */
+  margin-bottom: 20px;
 }
 
-.seller-image {
-  object-fit: contain;
+.seller-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the image fills the circle properly */
+  border-radius: 50%; /* Ensures the image itself is circular */
 }
 
 .seller-info {
@@ -169,4 +200,39 @@
   font-style: italic;
   color: var(--color-muted-foreground, #6b7280);
   margin: 0;
+}
+
+.popup-product-image-container {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  width: 25vw;
+  margin-bottom: 20px;
+}
+
+.popup-product-image {
+  object-fit: cover;
+}
+
+.popup-product-details {
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px;
+  gap: 16px;
+  width: 25vw;
+}
+
+.product-section {
+  border-right: 2px solid #cdbfcd;
+  margin-top: 7px;
+  margin-left: 10px;
+}
+
+.seller-section {
+  padding-left: 50px;
+  width: 30vw;
+  margin-top: 10px;
 }
