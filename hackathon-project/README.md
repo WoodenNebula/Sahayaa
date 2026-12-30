@@ -1,6 +1,6 @@
-# Sahaayaa E-commerce Learning Prototype
+# Sahaayaa E-commerce System
 
-A client-side React/Vite marketplace prototype for exploring the customer and seller/admin workflows of an e-commerce system. The app includes catalogue search and filtering, product details, customer sign-in, cart and stock rules, delivery checkout, order history, seller catalogue entry, and customer account creation.
+A React/Vite marketplace proof of concept for exploring customer and administrator/seller workflows. It includes catalogue management, customer account creation, product browse and search, a stock-aware cart, checkout, and order history.
 
 ## Run locally
 
@@ -11,16 +11,16 @@ npm run dev
 
 The demo accounts are:
 
-| Role | Email | Password |
-|---|---|---|
+| Role                   | Email                 | Password   |
+| ---------------------- | --------------------- | ---------- |
 | Seller / administrator | `admin@sahaayaa.test` | `admin123` |
-| Customer | `user@sahaayaa.test` | `user123` |
+| Customer               | `user@sahaayaa.test`  | `user123`  |
 
 Catalogue updates, accounts, cart contents, and orders are saved in the current browser's local storage. Use a fresh browser profile or clear the `sahaayaa-ecom-store` and `sahaayaa-ecom-session` local-storage entries to reset the demo.
 
-## Payment and security scope
+## eSewa checkout and security scope
 
-The eSewa-branded screen is a simulation only. It never connects to eSewa, collects payment credentials, or transfers money. A real sandbox connection needs a backend to sign provider requests and verify payment responses; merchant secrets must not be put in this browser app. Login, roles, and user data are also demonstration-only and are not production security.
+The checkout uses eSewa branding and completes through the project's local order flow. It does not call eSewa's gateway, collect wallet credentials, or transfer funds. Accounts, roles, products, cart, and orders are stored in the current browser and are for coursework use rather than production security.
 
 ## Tests and report
 

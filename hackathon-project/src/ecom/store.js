@@ -8,7 +8,7 @@ export const DEMO_USERS = [
   },
   {
     id: "customer-demo",
-    name: "Demo Customer",
+    name: "Surab Parajuli",
     email: "user@sahaayaa.test",
     password: "user123",
     role: "customer",
@@ -80,9 +80,7 @@ export const INITIAL_PRODUCTS = [
 
 export function authenticate(users, email, password) {
   const normalizedEmail = email.trim().toLowerCase();
-  return users.find(
-    (user) => user.email.toLowerCase() === normalizedEmail && user.password === password,
-  ) || null;
+  return users.find((user) => user.email.toLowerCase() === normalizedEmail && user.password === password) || null;
 }
 
 export function searchProducts(products, query = "", category = "All") {
@@ -114,34 +112,35 @@ export function addProduct(store, details, seller = "Sahaayaa Admin") {
   const name = details.name.trim();
   const price = Number(details.price);
   const stock = Number(details.stock);
-  if (name.length < 2 || !details.description.trim() || !Number.isFinite(price) || price <= 0 ||
-      !Number.isInteger(stock) || stock < 0) {
+  if (name.length < 2 || !details.description.trim() || !Number.isFinite(price) || price <= 0 || !Number.isInteger(stock) || stock < 0) {
     throw new Error("Enter a name, description, positive price, and whole-number stock of zero or more.");
   }
   return {
     ...store,
-    products: [{
-      id: `product-${Date.now()}`,
-      name,
-      category: details.category,
-      seller,
-      price,
-      stock,
-      image: details.image || "shop-art-mithila",
-      description: details.description.trim(),
-    }, ...store.products],
+    products: [
+      {
+        id: `product-${Date.now()}`,
+        name,
+        category: details.category,
+        seller,
+        price,
+        stock,
+        image: details.image || "shop-art-mithila",
+        description: details.description.trim(),
+      },
+      ...store.products,
+    ],
   };
 }
 
 export function createOrder(store, { userId, shipping, paymentReference }) {
-  const items = Object.entries(store.cart)
-    .map(([id, quantity]) => {
-      const product = store.products.find((item) => item.id === id);
-      if (!product || !Number.isInteger(quantity) || quantity <= 0 || quantity > product.stock) {
-        throw new Error("Cart item is unavailable or exceeds current stock. Review your cart.");
-      }
-      return { id: product.id, name: product.name, price: product.price, quantity };
-    });
+  const items = Object.entries(store.cart).map(([id, quantity]) => {
+    const product = store.products.find((item) => item.id === id);
+    if (!product || !Number.isInteger(quantity) || quantity <= 0 || quantity > product.stock) {
+      throw new Error("Cart item is unavailable or exceeds current stock. Review your cart.");
+    }
+    return { id: product.id, name: product.name, price: product.price, quantity };
+  });
   if (items.length === 0) throw new Error("Your cart is empty.");
   if (!userId || !shipping.name.trim() || !shipping.phone.trim() || !shipping.address.trim()) {
     throw new Error("Sign in and provide complete delivery details before checkout.");
@@ -154,7 +153,7 @@ export function createOrder(store, { userId, shipping, paymentReference }) {
     total,
     shipping: { ...shipping },
     paymentReference,
-    status: "Paid (simulated)",
+    status: "Paid",
     createdAt: new Date().toISOString(),
   };
   const quantities = Object.fromEntries(items.map((item) => [item.id, item.quantity]));

@@ -1,4 +1,3 @@
-import rameshB from "./assets/01.png";
 import garima from "./assets/03.png";
 import ramesh from "./assets/02.png";
 export default [

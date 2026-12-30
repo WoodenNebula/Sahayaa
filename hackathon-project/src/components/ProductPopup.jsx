@@ -1,7 +1,6 @@
 import "../styles/product-popup.css";
 
 export default function ProductPopup({
-  id,
   name,
   seller,
   price,

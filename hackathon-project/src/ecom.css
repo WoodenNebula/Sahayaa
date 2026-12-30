@@ -131,12 +131,10 @@
 .modal-price { display: block; margin: 18px 0 2px; }
 .product-modal .primary-button { margin-top: 17px; }
 .payment-modal { text-align: center; }
-.esewa-logo { margin-bottom: 17px; color: #55a644; font: 700 26px Arial, sans-serif; }
-.esewa-logo span { display: inline-block; margin: 0 2px; color: white; background: #55a644; border-radius: 50%; padding: 1px 5px; }
+.esewa-logo { display: block; width: 150px; height: 79px; object-fit: contain; margin: 0 auto 10px; }
 .payment-modal > p { color: var(--muted); font-size: 12px; line-height: 1.7; }
 .payment-amount { display: grid; gap: 10px; margin: 20px 0; padding: 15px; background: #f6f7f3; font-size: 11px; }
 .payment-amount strong { font-size: 22px; }
-.sandbox-banner { padding: 9px; margin-bottom: 14px; background: #fff4d6; color: #795b1b; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
 .payment-cancel { width: 100%; margin-top: 9px; }
 
 @media (max-width: 760px) {
